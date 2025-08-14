@@ -1,0 +1,329 @@
+:root {
+  --black: rgb(36, 37, 46);
+  --grey: rgb(51, 52, 70);
+  --light-grey: rgb(70, 71, 94);
+  --primary: rgb(127, 140, 170);
+  --secondary: rgb(148, 162, 196);
+  --white: rgb(215,215,215);
+  font-family: "Roboto";
+  color: var(--white);
+}
+
+body {
+  background-color: var(--black);
+  margin: 0;
+}
+
+footer {
+  background-color: var(--grey);
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+}
+
+.headericon {
+  margin-left: 1rem;
+  margin-right: auto;
+  font-size: 1.5rem;
+}
+
+header {
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  flex-direction: row;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background-color: var(--grey);
+}
+
+button {
+  padding: 0.8rem;
+  background-color: var(--light-grey);
+  height: 100%;
+  border-color: rgba(0,0,0,0);
+  color: var(--white);
+  text-wrap: nowrap;
+}
+
+nav a:link {
+  color: var(--white);
+  text-decoration: none;
+}
+
+button a:visited {
+  color: var(--white);
+}
+
+button:hover {
+  background-color: var(--primary);
+}
+
+article {
+  max-width: 100%;
+}
+
+article > div:nth-child(odd) {
+  background-color: var(--grey);
+}
+
+article > div:nth-child(even) {
+  background-color: var(---black);
+}
+
+article > div > div {
+  margin-left: 20rem;
+  margin-right: 20rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+.headerimg {
+  width: 100%;
+  object-fit: cover;
+  max-height: 15rem;
+}
+
+.headertext {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+#findusimgcontainer {
+  margin-top: auto;
+  margin-bottom: auto;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: row;
+}
+
+#findusimg {
+  max-height: 12rem;
+  border-radius: 5px;
+  margin: 0.5rem;
+}
+
+
+.imagedisplay {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  max-width: 100%;
+  height: 28rem;
+}
+
+.imagedisplay img {
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.imagedisplay img:hover {
+  transform: scale(1.02);
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: var(--light-grey);
+  border-spacing: 10px;
+  border-radius: 5px;
+}
+
+tr {
+  text-align: center;
+}
+
+td {
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@media (max-width: 2100px) {
+  .imagedisplay {
+    height: 22rem;
+  }
+}
+
+@media (max-width: 1700px) {
+  article > div > div {
+    margin-left: 5rem;
+    margin-right: 5rem;
+  }
+
+  .imagedisplay {
+    height: 16rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  article > div > div {
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
+
+  .imagedisplay {
+    height: 15rem;
+  }
+}
+
+@media (max-width: 750px) {
+  .imagedisplay {
+    overflow-x: scroll;
+    overflow-y: hidden;
+  }
+
+  .headericon {
+    font-size: 1.1rem;
+  }
+
+  .whatsonschedule {
+    overflow-x: scroll;
+    overflow-y: hidden;
+  }
+
+  td {
+    padding: 5px;
+  }
+
+  .whatsonright > p {
+    font-size: 0.9rem;
+    overflow-y: scroll;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+  }
+
+  article > div > div {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+  }
+  
+  .headertext {
+    margin-top: 0.5rem;
+  }
+
+  #findusimgcontainer {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 380px) {
+  .headericon {
+    margin-left: 0.5rem;
+  }
+
+  #findusimg {
+    height: 9rem;
+  }
+}
+
+.whatsoncard {
+  background-color: var(--grey);
+  display: flex;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  max-height: 15rem;
+}
+
+.whatsoncard:hover {
+  transform: scale(1.02);
+}
+
+.whatsoncard > img {
+  height: 15rem;
+  width: auto;
+  flex-shrink: 0;
+  float: left;
+}
+
+.whatsoncard > div {
+  float: right;
+}
+
+.whatsonright > p {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.whatsonright {
+  display: flex; 
+  flex-direction: column; 
+  min-width: 0;
+  width: 100%;
+}
+
+.whatsontitle {
+  background-color: var(--light-grey);
+  padding: 10px;
+  font-size: 1.2rem;
+}
+
+.whatsonschedule {
+  display: flex;
+  flex-direction: row;
+  align-self: flex-end;
+  width: 100%;
+  background-color: var(--light-grey);
+  flex-shrink: 0;
+}
+
+.whatsonschedule button {
+  width: 100%;
+}
+
+fieldset {
+  border-style: none;
+}
+
+#signup {
+  width: 100%;
+}
+
+input {
+  background-color: var(--grey);
+  height: 100%;
+  color: var(--white);
+  border-style: none;
+  height: 1.8rem;
+  border-radius: 3px;
+}
+
+input::placeholder {
+  color: rgb(87, 88, 116);
+}
+
+input:focus {
+  background-color: var(--black);
+  outline-color: var(--light-grey);
+}
+
+input:not([type=radio]) {
+  width: 100%;
+}
+
+select {
+  background-color: var(--grey);
+  height: 100%;
+  width: 100%;
+  color: var(--white);
+  border-style: none;
+  height: 1.5rem;
+}
+
+fieldset > div {
+  display: flex; 
+  flex-direction: row; 
+  justify-content: center; 
+  width: 100%; 
+  background-color: var(--light-grey); 
+  margin-top: 5px;
+  border-radius: 5px;
+}
